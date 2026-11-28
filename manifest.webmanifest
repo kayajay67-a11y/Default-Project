@@ -1,0 +1,19 @@
+{
+  "name": "My Daily Routine",
+  "short_name": "Daily Routine",
+  "description": "Plan your day, manage tasks and habits, and track your progress.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f6fb",
+  "theme_color": "#1e2a5a",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

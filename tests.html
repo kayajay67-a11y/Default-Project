@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Daily Routine — Browser Tests</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>body { padding: 28px; } .test-output { max-width: 900px; margin: 0 auto; } .test-line { padding: 6px 0; border-bottom: 1px solid var(--border); } .pass { color: var(--green); } .fail { color: var(--red); }</style>
+  </head>
+  <body>
+    <div class="test-output">
+      <div class="page-head">
+        <div><h1>Browser tests</h1><p>Pure JavaScript checks — no Node, packages or build step.</p></div>
+        <a class="btn btn-secondary" href="./index.html">Back to app</a>
+      </div>
+      <div id="summary" class="card card-pad">Running tests…</div>
+      <div id="results" class="card card-pad mt-3"></div>
+    </div>
+    <script src="config.js"></script>
+    <script src="js/core.js"></script>
+    <script src="tests.js"></script>
+  </body>
+</html>
